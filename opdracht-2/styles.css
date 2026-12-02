@@ -1,0 +1,116 @@
+/* 2a: Globale pagina layout */
+.container {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 250px;
+    flex-shrink: 0;
+    justify-content: space-between;
+    gap: 25px;
+    overflow-y: auto;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    flex-basis: calc(100vw - 350px);
+    flex-grow: 1;
+    flex-shrink: 1;
+    overflow-y: auto;
+}
+
+
+/* 2b: Verticale navigatie */
+.menu-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.company-logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.company-logo img {
+    width: 35px;
+}
+
+.menu-section > ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.menu-section li a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.menu-section li a img {
+    width: 20px;
+}
+
+.btn-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 2c: Header en footer */
+header {
+    flex-shrink: 0;
+    padding: 160px 20px;
+    background-image: url('../assets/placeholder-image.svg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+footer {
+    flex-shrink: 0;
+    padding: 8px;
+    background-color: #383838;
+    color: #fff;
+    text-align: center;
+}
+
+
+/* 2d: Productkaartenoverzicht */
+.products-overview {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 25px;
+    flex-grow: 1;
+    padding: 25px;
+}
+
+
+/* 2e: Inhoud productkaarten */
+.product {
+    display: flex;
+    flex-basis: 260px;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px;
+}
+.product > img {
+    width: 100%;
+}
+.prize-tag {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.prize-tag img {
+    width: 24px;
+}

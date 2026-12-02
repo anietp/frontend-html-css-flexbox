@@ -1,0 +1,103 @@
+/* Basics */
+ul {
+    list-style: none;
+}
+
+/* Opdracht 1a - Navigatiebalk 1 */
+.navbar-one ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* Opdracht 1b - Navigatiebalk 2 */
+.navbar-two  {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.navbar-two ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-basis: 500px;
+}
+
+/* Opdracht 1c - Navigatiebalk 3 */
+.navbar-three  {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-three > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: 180px;
+}
+.navbar-three ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-basis: 500px;
+}
+
+/* Opdracht 1d - Navigatiebalk 4 */
+.navbar-four {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-four-first {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: 650px;
+}
+.navbar-four-first div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: 180px;
+}
+.navbar-four-first ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.navbar-four > ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-basis: 200px;
+}
+
+/* Opdracht 1d - Navigatiebalk 5 */
+.navbar-five {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-five > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-basis: 180px;
+}
+.navbar-five > ul {
+    display: flex;
+    flex-direction: row;
+}
+.navbar-four-btns {
+    align-items: center;
+    justify-content: space-between;
+    flex-basis: 200px;
+}
